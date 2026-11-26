@@ -1,16 +1,17 @@
 {
   "schema": 1,
-  "version": "0.2.1",
+  "version": "0.2.2",
   "published": "2026-11-26",
   "notes": [
+    "Corrige la actualización automática del launcher y la instalación en el equipo desde el zip.",
     "Avisos de Windows también en copias instaladas a mano: el acceso del menú Inicio se crea o corrige solo.",
     "Incluye todo lo de 0.2.0: guía de inicio, catálogo en línea, carrusel nuevo y capturas HD."
   ],
   "downloads": {
     "win32": {
-      "url": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/launcher-v0.2.1/ZUENA-Plugins-0.2.1-win-x64.zip",
-      "sha256": "c0bdc4a19871d0d14ac52c8553453dc325ccdade54c799c40b9ad32032c75da6",
-      "size": 168062042
+      "url": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/launcher-v0.2.2/ZUENA-Plugins-0.2.2-win-x64.zip",
+      "sha256": "7dd02076a11cc8c446ff888e0d903e4d552b4e898290567c865a3b3e86ff6266",
+      "size": 168062382
     }
   }
 }
