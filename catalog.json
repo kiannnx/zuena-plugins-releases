@@ -25,16 +25,16 @@
       ],
       "downloads": {
         "win32": {
-          "url": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-0.3.2-win32.zip",
+          "url": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-0.3.2-win32.zip",
           "sha256": "d370706485b1e27d8e33274fa1617b3877d5e6c73ad7dca243fb85e9c1cd76ed",
           "size": 4134828
         }
       },
       "media": {
-        "video": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-stage.mp4",
-        "poster": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-stage.jpg",
-        "videoDark": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-stage-oscuro.mp4",
-        "posterDark": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-stage-oscuro.jpg"
+        "video": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-stage.mp4",
+        "poster": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-stage.jpg",
+        "videoDark": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-stage-oscuro.mp4",
+        "posterDark": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-stage-oscuro.jpg"
       },
       "headline": "Ecualización dinámica que *escucha* antes de cortar.",
       "summary": "Cada banda puede reaccionar a la música: corta una resonancia solo cuando aparece y la suelta cuando se va. Trabajá Mid y Side por separado y elegí entre latencia cero o Fase Natural sobremuestreada.",
@@ -72,19 +72,19 @@
       ],
       "gallery": [
         {
-          "src": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-shot-claro.jpg",
+          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-shot-claro.jpg",
           "caption": "Vista completa en modo claro"
         },
         {
-          "src": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-shot-oscuro.jpg",
+          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-shot-oscuro.jpg",
           "caption": "Modo oscuro"
         },
         {
-          "src": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-shot-banda.jpg",
+          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-shot-banda.jpg",
           "caption": "Banda con dinámica"
         },
         {
-          "src": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-shot-curva.jpg",
+          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-shot-curva.jpg",
           "caption": "Curva, fase y analizador"
         }
       ],
@@ -208,11 +208,11 @@
       ],
       "gallery": [
         {
-          "src": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-shot-claro.jpg",
+          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-shot-claro.jpg",
           "caption": "Panel de Luma con el preset Voz al frente"
         },
         {
-          "src": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-shot-oscuro.jpg",
+          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-shot-oscuro.jpg",
           "caption": "Panel de Luma en modo oscuro"
         }
       ],
@@ -257,16 +257,16 @@
       ],
       "downloads": {
         "win32": {
-          "url": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-0.1.0-win32.zip",
+          "url": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-0.1.0-win32.zip",
           "sha256": "9caed5c628299fd817f57658692b0709f228bebccf91554791f1dc164102223e",
           "size": 3889610
         }
       },
       "media": {
-        "video": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-stage.mp4",
-        "poster": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-stage.jpg",
-        "videoDark": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-stage-oscuro.mp4",
-        "posterDark": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-stage-oscuro.jpg"
+        "video": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-stage.mp4",
+        "poster": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-stage.jpg",
+        "videoDark": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-stage-oscuro.mp4",
+        "posterDark": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-stage-oscuro.jpg"
       }
     },
     {
