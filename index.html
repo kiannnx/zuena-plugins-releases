@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ZUENA Plugins · Descargar el launcher</title>
+  <meta name="description" content="Plugins de audio VST3 gratis. Descargá el launcher de ZUENA Plugins para Windows: elegís un plugin, se descarga verificado y queda listo en tu DAW." />
+  <meta name="color-scheme" content="light dark" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://github.com https://*.githubusercontent.com data:; media-src 'self' https://github.com https://*.githubusercontent.com; connect-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'" />
+  <meta property="og:title" content="ZUENA Plugins" />
+  <meta property="og:description" content="Plugins de audio VST3 gratis, listos en tu DAW." />
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/inter-tight-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="site.css" />
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <div class="light" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <header class="top">
+    <a class="brand" href="./" aria-label="ZUENA Plugins, inicio">
+      <img class="brand__logo brand__logo--light" src="assets/logo.svg" alt="" width="32" height="32" />
+      <img class="brand__logo brand__logo--dark" src="assets/logo-invertido.svg" alt="" width="32" height="32" />
+      <span class="brand__name">ZUENA</span><span class="brand__sub">Plugins</span>
+    </a>
+    <nav class="top__nav" aria-label="Secciones">
+      <a href="#plugins">Plugins</a>
+      <a href="#instalar">Cómo se instala</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__copy reveal">
+        <p class="eyebrow">Launcher para Windows · Gratis</p>
+        <h1 id="hero-title">Plugins de audio, <em>listos</em> en tu DAW.</h1>
+        <p class="lead">Elegís un plugin, se descarga verificado y queda instalado en la carpeta VST3. Sin cuenta, sin registro y sin pagar.</p>
+        <div class="cta">
+          <a class="btn btn--primary" id="download" href="https://github.com/NetoShifflexD/zuena-plugins-releases/releases" data-state="loading">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19h14" /></svg>
+            <span id="download-label">Descargar para Windows</span>
+          </a>
+          <a class="btn" href="#instalar">Cómo se instala</a>
+        </div>
+        <p class="meta" id="download-meta">Windows 10 y 11 · 64 bits</p>
+        <p class="note" id="os-note" hidden>Por ahora el launcher es solo para Windows. Podés descargarlo igual y abrirlo en una PC con Windows.</p>
+      </div>
+      <figure class="hero__shot reveal">
+        <picture>
+          <source srcset="assets/launcher-oscuro.jpg" media="(prefers-color-scheme: dark)" />
+          <img src="assets/launcher-claro.jpg" alt="El launcher de ZUENA Plugins mostrando ZUENA EQ en Destacado" width="1360" height="820" />
+        </picture>
+      </figure>
+    </section>
+
+    <section class="verify reveal" aria-label="Verificación del archivo">
+      <dl>
+        <div><dt>Versión</dt><dd id="v-version">—</dd></div>
+        <div><dt>Publicada</dt><dd id="v-date">—</dd></div>
+        <div><dt>Tamaño</dt><dd id="v-size">—</dd></div>
+        <div class="verify__hash"><dt>SHA-256</dt><dd><code id="v-sha">—</code><button class="copy" id="copy-sha" type="button" hidden>Copiar</button></dd></div>
+      </dl>
+    </section>
+
+    <section class="block" id="plugins" aria-labelledby="plugins-title">
+      <header class="block__head reveal">
+        <p class="eyebrow">Catálogo</p>
+        <h2 id="plugins-title">Lo que podés instalar <em>hoy</em>.</h2>
+        <p class="block__lead">El catálogo se actualiza solo dentro del launcher. Cuando sale un plugin o una versión nueva, te avisa.</p>
+      </header>
+      <div class="plugins" id="plugin-list" aria-live="polite">
+        <p class="empty">Cargando el catálogo…</p>
+      </div>
+    </section>
+
+    <section class="block" id="instalar" aria-labelledby="install-title">
+      <header class="block__head reveal">
+        <p class="eyebrow">Instalación</p>
+        <h2 id="install-title">Tres pasos, <em>una</em> vez.</h2>
+      </header>
+      <ol class="steps">
+        <li class="step reveal">
+          <span class="step__n">01</span>
+          <h3>Descomprimí el .zip</h3>
+          <p>Adentro está la carpeta <b>ZUENA Plugins</b>. Abrí <b>ZUENA Plugins.exe</b>.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__n">02</span>
+          <h3>Si Windows avisa, seguí</h3>
+          <p>Los archivos no llevan firma digital de editor. Si ves «Windows protegió tu PC», tocá <b>Más información</b> y después <b>Ejecutar de todas formas</b>.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__n">03</span>
+          <h3>Seguí la guía de inicio</h3>
+          <p>Elegís tema, conexión y avisos. Te ofrece instalarlo en el equipo con accesos directos, y desde ahí se actualiza solo.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="block block--split" id="novedades" aria-labelledby="news-title">
+      <header class="block__head reveal">
+        <p class="eyebrow">Novedades</p>
+        <h2 id="news-title">Qué trae la <em id="news-version">última</em> versión.</h2>
+      </header>
+      <ul class="news reveal" id="news-list"><li>Cargando…</li></ul>
+    </section>
+
+    <section class="block" id="preguntas" aria-labelledby="faq-title">
+      <header class="block__head reveal">
+        <p class="eyebrow">Preguntas</p>
+        <h2 id="faq-title">Lo que conviene <em>saber</em>.</h2>
+      </header>
+      <div class="faq" id="faq">
+        <details class="reveal"><summary>¿Es gratis de verdad?</summary><p>Sí. El launcher y los plugins se descargan gratis, sin cuenta y sin registro.</p></details>
+        <details class="reveal"><summary>¿En qué DAW funcionan los plugins?</summary><p>En cualquier DAW de Windows que cargue VST3. El launcher los instala en <code>C:\Program Files\Common Files\VST3</code>, la carpeta que escanean todos.</p></details>
+        <details class="reveal"><summary>¿Por qué Windows me avisa al abrirlo?</summary><p>Porque los archivos no llevan una firma digital de editor, que es un certificado pago. Cada descarga se verifica con SHA-256 antes de instalarse, y podés comparar el del launcher con el de esta página.</p></details>
+        <details class="reveal" id="faq-data"><summary>¿Qué datos envía el launcher?</summary><p>Ninguno tuyo. Lee el catálogo público en GitHub para saber si hay plugins nuevos o actualizaciones.</p></details>
+        <details class="reveal"><summary>¿Hay versión para macOS?</summary><p>Todavía no. Por ahora el launcher y los plugins son solo para Windows 10 y 11 de 64 bits.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span class="foot__brand"><img class="brand__logo brand__logo--light" src="assets/logo.svg" alt="" width="20" height="20" /><img class="brand__logo brand__logo--dark" src="assets/logo-invertido.svg" alt="" width="20" height="20" />ZUENA Plugins</span>
+    <span>Todas las descargas: <a href="https://github.com/NetoShifflexD/zuena-plugins-releases/releases">releases en GitHub</a></span>
+    <span id="foot-updated"></span>
+  </footer>
+</body>
+</html>
