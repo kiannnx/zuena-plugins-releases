@@ -1,0 +1,286 @@
+{
+  "schema": 1,
+  "updated": "2026-11-26",
+  "featured": "zuena-eq",
+  "plugins": [
+    {
+      "id": "zuena-eq",
+      "name": "ZUENA EQ",
+      "status": "available",
+      "version": "0.3.1",
+      "category": "Ecualizador dinámico",
+      "icon": "filter",
+      "accent": [
+        "#5ff0ff",
+        "#b9a8ff"
+      ],
+      "bundle": "ZUENA EQ.vst3",
+      "tagline": "Ecualizador dinámico de 24 bandas con Fase Natural 2x",
+      "description": "ZUENA EQ procesa todo en 64 bits con filtros de estado variable (TPT SVF) diseñados para seguir la curva analógica hasta el borde del espectro. Los cambios de tipo, pendiente o canal se funden en 5 ms, así que podés automatizarlo sin clics.\n\nLa interfaz muestra la curva compuesta, cada banda por separado, la fase y el espectro antes y después. Podés crear bandas con doble clic, seleccionar varias con un lazo, escribir la frecuencia como nota musical (A4) y deshacer cualquier cambio.",
+      "tags": [
+        "EQ",
+        "Fase Natural",
+        "Dinámico",
+        "Mid/Side"
+      ],
+      "downloads": {
+        "win32": {
+          "url": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.1/zuena-eq-0.3.1-win32.zip",
+          "sha256": "a62c80becd35471ddebd4987e24ec89e3c94c862d42ec5b3e2c6bb7b655384d8",
+          "size": 4134828
+        }
+      },
+      "media": {
+        "video": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.1/zuena-eq-stage.mp4",
+        "poster": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.1/zuena-eq-stage.jpg",
+        "videoDark": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.1/zuena-eq-stage-oscuro.mp4",
+        "posterDark": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.1/zuena-eq-stage-oscuro.jpg"
+      },
+      "headline": "Ecualización dinámica que *escucha* antes de cortar.",
+      "summary": "Cada banda puede reaccionar a la música: corta una resonancia solo cuando aparece y la suelta cuando se va. Trabajá Mid y Side por separado y elegí entre latencia cero o Fase Natural sobremuestreada.",
+      "highlights": [
+        {
+          "icon": "dynamic",
+          "title": "Dinámica por banda",
+          "text": "Umbral, rango, ratio, ataque y relajación en cada banda. El detector escucha solo su zona de frecuencias."
+        },
+        {
+          "icon": "phase",
+          "title": "Latencia cero o Fase Natural",
+          "text": "Fase Natural procesa a 2x con un filtro halfband de 63 coeficientes: 31 muestras de latencia, informadas al DAW."
+        },
+        {
+          "icon": "stereo",
+          "title": "Estéreo, L, R, Mid y Side",
+          "text": "Cada banda elige qué parte de la señal procesa, con fundidos sin clics al cambiar."
+        },
+        {
+          "icon": "spectrum",
+          "title": "Analizador antes y después",
+          "text": "FFT de 4096 puntos con ventana Blackman-Harris, retención de picos y congelado."
+        },
+        {
+          "icon": "gain",
+          "title": "Auto-Gain y escala global",
+          "text": "Compará sin que el volumen te engañe y escalá toda la curva de 0 a 200 %."
+        },
+        {
+          "icon": "compare",
+          "title": "A/B, presets y deshacer",
+          "text": "Dos estados para comparar, presets de fábrica y deshacer y rehacer de cada gesto."
+        }
+      ],
+      "gallery": [
+        {
+          "src": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.1/zuena-eq-shot-claro.jpg",
+          "caption": "Vista completa en modo claro"
+        },
+        {
+          "src": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.1/zuena-eq-shot-oscuro.jpg",
+          "caption": "Modo oscuro"
+        },
+        {
+          "src": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.1/zuena-eq-shot-banda.jpg",
+          "caption": "Banda con dinámica"
+        },
+        {
+          "src": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.1/zuena-eq-shot-curva.jpg",
+          "caption": "Curva, fase y analizador"
+        }
+      ],
+      "specs": [
+        [
+          "Formato",
+          "VST3 · 64 bits"
+        ],
+        [
+          "Sistema",
+          "Windows x64"
+        ],
+        [
+          "Bandas",
+          "24"
+        ],
+        [
+          "Tipos de filtro",
+          "10"
+        ],
+        [
+          "Pendientes de corte",
+          "6 a 96 dB/oct"
+        ],
+        [
+          "Procesamiento",
+          "64 bits (double)"
+        ],
+        [
+          "Latencia",
+          "0 o 31 muestras"
+        ],
+        [
+          "Parámetros automatizables",
+          "365"
+        ]
+      ],
+      "changelog": [
+        {
+          "version": "0.3.1",
+          "date": "2026-11-26",
+          "items": [
+            "El modo oscuro ya no parpadea con varias instancias abiertas.",
+            "El bypass global en Fase Natural deja la señal intacta, sin ganancia de salida ni Auto-Gain.",
+            "La interfaz sigue respondiendo aunque el DAW deje de refrescar la ventana.",
+            "El archivo del plugin informa su versión real a Windows."
+          ]
+        },
+        {
+          "version": "0.3.0",
+          "date": "2026-11-26",
+          "items": [
+            "Fase Natural 2x, Auto-Gain y escala global de 0 a 200 %.",
+            "Nuevos filtros Flat Tilt y All Pass.",
+            "Modo oscuro, presets de fábrica y comparación A/B.",
+            "Selección múltiple con lazo y entrada de frecuencia por nota musical."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zuena-luma",
+      "name": "ZUENA Luma",
+      "version": "0.1.0",
+      "status": "available",
+      "category": "Compresor óptico",
+      "icon": "knob",
+      "accent": [
+        "#ffd28a",
+        "#b9a8ff"
+      ],
+      "bundle": "ZUENA Luma.vst3",
+      "tagline": "Compresión óptica con memoria y vúmetro calibrado",
+      "description": "Luma nivela voces, bajos y buses con una célula óptica de dos tiempos. Un golpe breve recupera antes que una nota sostenida. Manejá la cantidad de compresión y la ganancia desde los dos controles principales.",
+      "headline": "La luz tiene *memoria*.",
+      "summary": "Nivelá una voz de cerca o sostené un bajo. La célula recupera según cuánto tiempo recibió señal. Escuchá el resultado y seguí en la aguja la reducción que aplica.",
+      "tags": [
+        "Óptico",
+        "Voces",
+        "Sidechain",
+        "Paralelo"
+      ],
+      "highlights": [
+        {
+          "icon": "dynamic",
+          "title": "Dos tiempos ópticos",
+          "text": "La rama rápida sigue los ataques. La lenta acumula exposición en las notas largas. Recuperación ajusta las dos."
+        },
+        {
+          "icon": "gain",
+          "title": "Compress y Limit",
+          "text": "Elegí una relación de 3:1 o 12:1, ambas con rodilla suave. La ganancia actúa sobre la señal comprimida."
+        },
+        {
+          "icon": "spectrum",
+          "title": "Detector por frecuencia",
+          "text": "Filtrá graves de hasta 300 Hz o enfatizá los agudos del detector. El audio conserva su balance tonal."
+        },
+        {
+          "icon": "stereo",
+          "title": "Sidechain externo",
+          "text": "Enviá otra pista al bus auxiliar del DAW. La reducción enlazada conserva la posición de la señal estéreo."
+        },
+        {
+          "icon": "compare",
+          "title": "Tres lecturas en una aguja",
+          "text": "Alterná reducción, entrada y salida. Un seno a −18 dBFS de pico marca 0 VU."
+        },
+        {
+          "icon": "voice",
+          "title": "Mezcla paralela",
+          "text": "Combiná la señal directa y la comprimida sin añadir latencia. Cuatro ajustes de fábrica cubren voz, bajo, bus paralelo e inicio."
+        }
+      ],
+      "gallery": [
+        {
+          "src": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-shot-claro.jpg",
+          "caption": "Panel de Luma con el preset Voz al frente"
+        },
+        {
+          "src": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-shot-oscuro.jpg",
+          "caption": "Panel de Luma en modo oscuro"
+        }
+      ],
+      "specs": [
+        [
+          "Formato",
+          "VST3 · Windows x64"
+        ],
+        [
+          "Canales",
+          "Mono o estéreo enlazado"
+        ],
+        [
+          "Modo",
+          "Compress 3:1 · Limit 12:1"
+        ],
+        [
+          "Detector",
+          "Interno o sidechain mono/estéreo"
+        ],
+        [
+          "Referencia",
+          "0 VU = −18 dBFS de pico senoidal"
+        ],
+        [
+          "Latencia",
+          "0 muestras"
+        ],
+        [
+          "Automatización",
+          "10 parámetros"
+        ]
+      ],
+      "changelog": [
+        {
+          "version": "0.1.0",
+          "date": "2026-11-26",
+          "items": [
+            "Primera edición de Luma con memoria óptica, sidechain, presets y medición de entrada, salida y reducción."
+          ]
+        }
+      ],
+      "downloads": {
+        "win32": {
+          "url": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-0.1.0-win32.zip",
+          "sha256": "9caed5c628299fd817f57658692b0709f228bebccf91554791f1dc164102223e",
+          "size": 3889610
+        }
+      },
+      "media": {
+        "video": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-stage.mp4",
+        "poster": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-stage.jpg",
+        "videoDark": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-stage-oscuro.mp4",
+        "posterDark": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-stage-oscuro.jpg"
+      }
+    },
+    {
+      "id": "voxtransit",
+      "name": "VoxTransit",
+      "status": "coming-soon",
+      "version": "0.1.0",
+      "category": "Transiciones vocales",
+      "icon": "mic",
+      "accent": [
+        "#ffb3e1",
+        "#b9a8ff"
+      ],
+      "bundle": "VoxTransit.vst3",
+      "tagline": "Transiciones vocales sincronizadas al BPM",
+      "description": "Capturá una voz desde tu pista y convertila en entradas y salidas: risers, reverse swells, tape stops y dub throws. 30 presets, render sincronizado al tempo y arrastre directo del .wav a tu DAW.",
+      "tags": [
+        "Voz",
+        "Transiciones",
+        "Drag & Drop"
+      ]
+    }
+  ]
+}
