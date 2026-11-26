@@ -5,7 +5,7 @@ las descargas de los plugins y las versiones del propio launcher. El código fue
 
 ## Descargar el launcher (Windows 10/11, x64)
 
-**[ZUENA Plugins 0.2.0](https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/launcher-v0.2.0/ZUENA-Plugins-0.2.0-win-x64.zip)**
+**[ZUENA Plugins 0.2.1](https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/launcher-v0.2.1/ZUENA-Plugins-0.2.1-win-x64.zip)**
 
 1. Descomprimí el .zip y abrí **ZUENA Plugins.exe** dentro de la carpeta `ZUENA Plugins`.
 2. La guía de inicio te pide permiso para conectarse (catálogo y actualizaciones) y te ofrece instalarlo en el equipo.

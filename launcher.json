@@ -1,19 +1,16 @@
 {
   "schema": 1,
-  "version": "0.2.0",
+  "version": "0.2.1",
   "published": "2026-11-26",
   "notes": [
-    "Guía de inicio con idioma, tema, conexión y avisos.",
-    "Catálogo en línea: plugins nuevos y actualizaciones sin reinstalar el launcher.",
-    "Avisos de Windows y actualización automática del propio launcher.",
-    "Carrusel del catálogo rediseñado y capturas en alta definición.",
-    "Fichas con vídeo de fondo, galería y menor consumo de CPU."
+    "Avisos de Windows también en copias instaladas a mano: el acceso del menú Inicio se crea o corrige solo.",
+    "Incluye todo lo de 0.2.0: guía de inicio, catálogo en línea, carrusel nuevo y capturas HD."
   ],
   "downloads": {
     "win32": {
-      "url": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/launcher-v0.2.0/ZUENA-Plugins-0.2.0-win-x64.zip",
-      "sha256": "657691e0126141c75924e22b1ff2ed3771274b8b4b7d58e1699ae8e243b7e2cb",
-      "size": 168061778
+      "url": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/launcher-v0.2.1/ZUENA-Plugins-0.2.1-win-x64.zip",
+      "sha256": "c0bdc4a19871d0d14ac52c8553453dc325ccdade54c799c40b9ad32032c75da6",
+      "size": 168062042
     }
   }
 }
