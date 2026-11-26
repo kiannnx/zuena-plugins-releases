@@ -7,7 +7,7 @@
       "id": "zuena-eq",
       "name": "ZUENA EQ",
       "status": "available",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "category": "Ecualizador dinámico",
       "icon": "filter",
       "accent": [
@@ -25,16 +25,16 @@
       ],
       "downloads": {
         "win32": {
-          "url": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.1/zuena-eq-0.3.1-win32.zip",
-          "sha256": "a62c80becd35471ddebd4987e24ec89e3c94c862d42ec5b3e2c6bb7b655384d8",
+          "url": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-0.3.2-win32.zip",
+          "sha256": "d370706485b1e27d8e33274fa1617b3877d5e6c73ad7dca243fb85e9c1cd76ed",
           "size": 4134828
         }
       },
       "media": {
-        "video": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.1/zuena-eq-stage.mp4",
-        "poster": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.1/zuena-eq-stage.jpg",
-        "videoDark": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.1/zuena-eq-stage-oscuro.mp4",
-        "posterDark": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.1/zuena-eq-stage-oscuro.jpg"
+        "video": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-stage.mp4",
+        "poster": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-stage.jpg",
+        "videoDark": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-stage-oscuro.mp4",
+        "posterDark": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-stage-oscuro.jpg"
       },
       "headline": "Ecualización dinámica que *escucha* antes de cortar.",
       "summary": "Cada banda puede reaccionar a la música: corta una resonancia solo cuando aparece y la suelta cuando se va. Trabajá Mid y Side por separado y elegí entre latencia cero o Fase Natural sobremuestreada.",
@@ -72,19 +72,19 @@
       ],
       "gallery": [
         {
-          "src": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.1/zuena-eq-shot-claro.jpg",
+          "src": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-shot-claro.jpg",
           "caption": "Vista completa en modo claro"
         },
         {
-          "src": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.1/zuena-eq-shot-oscuro.jpg",
+          "src": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-shot-oscuro.jpg",
           "caption": "Modo oscuro"
         },
         {
-          "src": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.1/zuena-eq-shot-banda.jpg",
+          "src": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-shot-banda.jpg",
           "caption": "Banda con dinámica"
         },
         {
-          "src": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.1/zuena-eq-shot-curva.jpg",
+          "src": "https://github.com/NetoShifflexD/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-shot-curva.jpg",
           "caption": "Curva, fase y analizador"
         }
       ],
@@ -123,6 +123,13 @@
         ]
       ],
       "changelog": [
+        {
+          "version": "0.3.2",
+          "date": "2026-11-26",
+          "items": [
+            "La ficha de banda ya no aparece vacía al abrir el plugin: solo se muestra al seleccionar una banda."
+          ]
+        },
         {
           "version": "0.3.1",
           "date": "2026-11-26",
