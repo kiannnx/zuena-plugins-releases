@@ -7,7 +7,7 @@
       "id": "zuena-eq",
       "name": "ZUENA EQ",
       "status": "available",
-      "version": "0.3.2",
+      "version": "0.3.4",
       "category": "Ecualizador dinámico",
       "icon": "filter",
       "accent": [
@@ -25,16 +25,16 @@
       ],
       "downloads": {
         "win32": {
-          "url": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-0.3.2-win32.zip",
-          "sha256": "d370706485b1e27d8e33274fa1617b3877d5e6c73ad7dca243fb85e9c1cd76ed",
-          "size": 4134828
+          "url": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.4/zuena-eq-0.3.4-win32.zip",
+          "sha256": "4d623033d118c590bbec16c38d1d818c6062886e4f1b94ddf738a14ebe03074e",
+          "size": 4149164
         }
       },
       "media": {
-        "video": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-stage.mp4",
-        "poster": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-stage.jpg",
-        "videoDark": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-stage-oscuro.mp4",
-        "posterDark": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-stage-oscuro.jpg"
+        "video": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.4/zuena-eq-stage.mp4",
+        "poster": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.4/zuena-eq-stage.jpg",
+        "videoDark": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.4/zuena-eq-stage-oscuro.mp4",
+        "posterDark": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.4/zuena-eq-stage-oscuro.jpg"
       },
       "headline": "Ecualización dinámica que *escucha* antes de cortar.",
       "summary": "Cada banda puede reaccionar a la música: corta una resonancia solo cuando aparece y la suelta cuando se va. Trabajá Mid y Side por separado y elegí entre latencia cero o Fase Natural sobremuestreada.",
@@ -72,19 +72,19 @@
       ],
       "gallery": [
         {
-          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-shot-claro.jpg",
+          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.4/zuena-eq-shot-claro.jpg",
           "caption": "Vista completa en modo claro"
         },
         {
-          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-shot-oscuro.jpg",
+          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.4/zuena-eq-shot-oscuro.jpg",
           "caption": "Modo oscuro"
         },
         {
-          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-shot-banda.jpg",
+          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.4/zuena-eq-shot-banda.jpg",
           "caption": "Banda con dinámica"
         },
         {
-          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.2/zuena-eq-shot-curva.jpg",
+          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.4/zuena-eq-shot-curva.jpg",
           "caption": "Curva, fase y analizador"
         }
       ],
@@ -123,6 +123,22 @@
         ]
       ],
       "changelog": [
+        {
+          "version": "0.3.4",
+          "date": "2026-11-26",
+          "items": [
+            "Interfaz más liviana: las curvas de cada banda se recalculan solo cuando cambian y el gráfico no se redibuja si nada se mueve.",
+            "En monitores de 120/144/165 Hz la interfaz ya no dibuja más cuadros de los que se ven (tope de 60 a 80 por segundo)."
+          ]
+        },
+        {
+          "version": "0.3.3",
+          "date": "2026-11-26",
+          "items": [
+            "Tamaño de la interfaz de 70 % a 130 % (botón en la barra inferior): entra en notebooks y pantallas chicas.",
+            "La primera vez se abre con el tamaño más grande que entra en tu pantalla; después recuerda el que elijas."
+          ]
+        },
         {
           "version": "0.3.2",
           "date": "2026-11-26",

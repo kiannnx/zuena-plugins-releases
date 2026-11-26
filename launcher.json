@@ -1,17 +1,16 @@
 {
   "schema": 1,
-  "version": "0.2.2",
+  "version": "0.2.3",
   "published": "2026-11-26",
   "notes": [
-    "Corrige la actualización automática del launcher y la instalación en el equipo desde el zip.",
-    "Avisos de Windows también en copias instaladas a mano: el acceso del menú Inicio se crea o corrige solo.",
-    "Incluye todo lo de 0.2.0: guía de inicio, catálogo en línea, carrusel nuevo y capturas HD."
+    "Estadísticas anónimas opcionales: apagadas por defecto, se activan en la guía de inicio o en Ajustes › Conexión. Al apagarlas se borra lo enviado.",
+    "Incluye todo lo de 0.2.2: actualización automática e instalación en el equipo desde el zip."
   ],
   "downloads": {
     "win32": {
-      "url": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/launcher-v0.2.2/ZUENA-Plugins-0.2.2-win-x64.zip",
-      "sha256": "012f662f618f53ef855b94d70b52d977555ea258a7546111da2773ec58416b05",
-      "size": 168062449
+      "url": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/launcher-v0.2.3/ZUENA-Plugins-0.2.3-win-x64.zip",
+      "sha256": "f872c384724a88b55317e4d9f854a55f3946eaf480aee456aad8461554eca506",
+      "size": 168071785
     }
   }
 }

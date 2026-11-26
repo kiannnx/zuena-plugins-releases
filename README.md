@@ -5,7 +5,7 @@ las descargas de los plugins y las versiones del propio launcher. El código fue
 
 ## Descargar el launcher (Windows 10/11, x64)
 
-**[ZUENA Plugins 0.2.2](https://github.com/kiannnx/zuena-plugins-releases/releases/download/launcher-v0.2.2/ZUENA-Plugins-0.2.2-win-x64.zip)** · página de descarga: https://kiannnx.github.io/zuena-plugins-releases/
+**[ZUENA Plugins 0.2.3](https://github.com/kiannnx/zuena-plugins-releases/releases/download/launcher-v0.2.3/ZUENA-Plugins-0.2.3-win-x64.zip)** · página de descarga: https://kiannnx.github.io/zuena-plugins-releases/
 
 1. Descomprimí el .zip y abrí **ZUENA Plugins.exe** dentro de la carpeta `ZUENA Plugins`.
 2. La guía de inicio te pide permiso para conectarse (catálogo y actualizaciones) y te ofrece instalarlo en el equipo.
@@ -13,7 +13,7 @@ las descargas de los plugins y las versiones del propio launcher. El código fue
 
 ## Plugins
 
-- **ZUENA EQ** v0.3.2 · disponible
+- **ZUENA EQ** v0.3.4 · disponible
 - **ZUENA Luma** v0.1.0 · disponible
 - **VoxTransit** v0.1.0 · próximamente
 
