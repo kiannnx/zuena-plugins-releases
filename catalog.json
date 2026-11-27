@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "updated": "2026-11-26",
+  "updated": "2026-11-27",
   "featured": "zuena-eq",
   "plugins": [
     {
       "id": "zuena-eq",
       "name": "ZUENA EQ",
       "status": "available",
-      "version": "0.3.4",
+      "version": "0.3.5",
       "category": "Ecualizador dinámico",
       "icon": "filter",
       "accent": [
@@ -25,16 +25,16 @@
       ],
       "downloads": {
         "win32": {
-          "url": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.4/zuena-eq-0.3.4-win32.zip",
-          "sha256": "4d623033d118c590bbec16c38d1d818c6062886e4f1b94ddf738a14ebe03074e",
-          "size": 4149164
+          "url": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.5/zuena-eq-0.3.5-win32.zip",
+          "sha256": "70805a94f1b4a85fed97b6deb05d3d8f0fc80e76c1ca01f01a7a1cbcb5985554",
+          "size": 4160428
         }
       },
       "media": {
-        "video": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.4/zuena-eq-stage.mp4",
-        "poster": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.4/zuena-eq-stage.jpg",
-        "videoDark": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.4/zuena-eq-stage-oscuro.mp4",
-        "posterDark": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.4/zuena-eq-stage-oscuro.jpg"
+        "video": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.5/zuena-eq-stage.mp4",
+        "poster": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.5/zuena-eq-stage.jpg",
+        "videoDark": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.5/zuena-eq-stage-oscuro.mp4",
+        "posterDark": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.5/zuena-eq-stage-oscuro.jpg"
       },
       "headline": "Ecualización dinámica que *escucha* antes de cortar.",
       "summary": "Cada banda puede reaccionar a la música: corta una resonancia solo cuando aparece y la suelta cuando se va. Trabajá Mid y Side por separado y elegí entre latencia cero o Fase Natural sobremuestreada.",
@@ -72,19 +72,19 @@
       ],
       "gallery": [
         {
-          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.4/zuena-eq-shot-claro.jpg",
+          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.5/zuena-eq-shot-claro.jpg",
           "caption": "Vista completa en modo claro"
         },
         {
-          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.4/zuena-eq-shot-oscuro.jpg",
+          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.5/zuena-eq-shot-oscuro.jpg",
           "caption": "Modo oscuro"
         },
         {
-          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.4/zuena-eq-shot-banda.jpg",
+          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.5/zuena-eq-shot-banda.jpg",
           "caption": "Banda con dinámica"
         },
         {
-          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.4/zuena-eq-shot-curva.jpg",
+          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.5/zuena-eq-shot-curva.jpg",
           "caption": "Curva, fase y analizador"
         }
       ],
@@ -123,6 +123,14 @@
         ]
       ],
       "changelog": [
+        {
+          "version": "0.3.5",
+          "date": "2026-11-27",
+          "items": [
+            "Ficha de banda rediseñada: perillas grandes con el color de la banda, selectores a lo ancho y medidor en vivo de la dinámica.",
+            "Espectro más legible: contorno suavizado, luz que se desvanece hacia abajo y Pre como contorno discreto."
+          ]
+        },
         {
           "version": "0.3.4",
           "date": "2026-11-26",
@@ -171,7 +179,7 @@
     {
       "id": "zuena-luma",
       "name": "ZUENA Luma",
-      "version": "0.1.0",
+      "version": "0.4.0",
       "status": "available",
       "category": "Compresor óptico",
       "icon": "knob",
@@ -181,7 +189,7 @@
       ],
       "bundle": "ZUENA Luma.vst3",
       "tagline": "Compresión óptica con memoria y vúmetro calibrado",
-      "description": "Luma nivela voces, bajos y buses con una célula óptica de dos tiempos. Un golpe breve recupera antes que una nota sostenida. Manejá la cantidad de compresión y la ganancia desde los dos controles principales.",
+      "description": "Luma nivela voces, bajos y buses con una célula óptica de dos tiempos. Elegí entre el detector Clásico y Precisión, con filtros calibrados y energía medida por canal. Ajustá ataque, recuperación y límite de reducción, y escuchá el detector para afinar el sidechain.",
       "headline": "La luz tiene *memoria*.",
       "summary": "Nivelá una voz de cerca o sostené un bajo. La célula recupera según cuánto tiempo recibió señal. Escuchá el resultado y seguí en la aguja la reducción que aplica.",
       "tags": [
@@ -194,27 +202,27 @@
         {
           "icon": "dynamic",
           "title": "Dos tiempos ópticos",
-          "text": "La rama rápida sigue los ataques. La lenta acumula exposición en las notas largas. Recuperación ajusta las dos."
+          "text": "La rama rápida sigue los ataques con un ajuste de 1 a 40 ms. La lenta responde a las notas sostenidas. Recuperación ajusta las dos."
         },
         {
           "icon": "gain",
           "title": "Compress y Limit",
-          "text": "Elegí una relación de 3:1 o 12:1, ambas con rodilla suave. La ganancia actúa sobre la señal comprimida."
+          "text": "Elegí 3:1 o 12:1 con rodilla suave y fijá cuántos decibeles puede reducir. La ganancia afecta la rama comprimida."
         },
         {
           "icon": "spectrum",
           "title": "Detector por frecuencia",
-          "text": "Filtrá graves de hasta 300 Hz o enfatizá los agudos del detector. El audio conserva su balance tonal."
+          "text": "En Precisión, el paso alto coincide con la frecuencia seleccionada y el énfasis tiene su punto medio en 3,5 kHz. Escuchá qué está disparando la reducción."
         },
         {
           "icon": "stereo",
-          "title": "Sidechain externo",
-          "text": "Enviá otra pista al bus auxiliar del DAW. La reducción enlazada conserva la posición de la señal estéreo."
+          "title": "Sidechain y enlace L/R",
+          "text": "Usá el bus auxiliar del DAW y elegí cuánta reducción comparten los canales, desde dos respuestas independientes hasta un enlace completo."
         },
         {
           "icon": "compare",
-          "title": "Tres lecturas en una aguja",
-          "text": "Alterná reducción, entrada y salida. Un seno a −18 dBFS de pico marca 0 VU."
+          "title": "Vúmetro e historial L/R",
+          "text": "Alterná reducción, entrada y salida. El historial muestra la reducción por canal y los picos de entrada y salida se leen por separado."
         },
         {
           "icon": "voice",
@@ -224,12 +232,12 @@
       ],
       "gallery": [
         {
-          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-shot-claro.jpg",
-          "caption": "Panel de Luma con el preset Voz al frente"
+          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-luma-v0.4.0/zuena-luma-shot-claro.jpg",
+          "caption": "Panel claro de la versión 0.1.0"
         },
         {
-          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-shot-oscuro.jpg",
-          "caption": "Panel de Luma en modo oscuro"
+          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-luma-v0.4.0/zuena-luma-shot-oscuro.jpg",
+          "caption": "Panel oscuro de la versión 0.1.0"
         }
       ],
       "specs": [
@@ -239,7 +247,7 @@
         ],
         [
           "Canales",
-          "Mono o estéreo enlazado"
+          "Mono o estéreo con enlace regulable"
         ],
         [
           "Modo",
@@ -258,11 +266,43 @@
           "0 muestras"
         ],
         [
+          "Precisión",
+          "32 o 64 bits según el DAW"
+        ],
+        [
           "Automatización",
-          "10 parámetros"
+          "14 parámetros"
         ]
       ],
       "changelog": [
+        {
+          "version": "0.4.0",
+          "date": "2026-11-27",
+          "items": [
+            "Ganancia automática: repone lo que quita la compresión a una señal de −18 dBFS RMS (0 VU), para comparar con y sin efecto a igual volumen.",
+            "Modo Precisión con ataque dependiente del programa: los golpes grandes se controlan más rápido, como una célula óptica real.",
+            "Curva de compresión en pantalla con el punto de trabajo en vivo."
+          ]
+        },
+        {
+          "version": "0.3.0",
+          "date": "2026-11-26",
+          "items": [
+            "Modo Precisión con detector RMS de dos polos, filtros calibrados y una transición más suave alrededor del umbral.",
+            "El enlace estéreo de Precisión mide la energía de cada canal antes de compararlos.",
+            "El modo Clásico conserva el detector de las versiones anteriores y se selecciona al abrir esas sesiones."
+          ]
+        },
+        {
+          "version": "0.2.0",
+          "date": "2026-11-26",
+          "items": [
+            "Ataque, límite de reducción y enlace estéreo regulables.",
+            "Escucha del detector y fundido por potencia al cambiar de entrada.",
+            "Procesamiento a 32 o 64 bits y compatibilidad con los estados de 0.1.0.",
+            "Panel renovado con vúmetro, picos de muestra e historial de reducción por canal."
+          ]
+        },
         {
           "version": "0.1.0",
           "date": "2026-11-26",
@@ -273,16 +313,16 @@
       ],
       "downloads": {
         "win32": {
-          "url": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-0.1.0-win32.zip",
-          "sha256": "9caed5c628299fd817f57658692b0709f228bebccf91554791f1dc164102223e",
-          "size": 3889610
+          "url": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-luma-v0.4.0/zuena-luma-0.4.0-win32.zip",
+          "sha256": "226eee22e79df614d1ab504c2752efb81e96198984cccdc48bad6bfc1cbb700e",
+          "size": 3928010
         }
       },
       "media": {
-        "video": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-stage.mp4",
-        "poster": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-stage.jpg",
-        "videoDark": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-stage-oscuro.mp4",
-        "posterDark": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-luma-v0.1.0/zuena-luma-stage-oscuro.jpg"
+        "video": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-luma-v0.4.0/zuena-luma-stage.mp4",
+        "poster": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-luma-v0.4.0/zuena-luma-stage.jpg",
+        "videoDark": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-luma-v0.4.0/zuena-luma-stage-oscuro.mp4",
+        "posterDark": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-luma-v0.4.0/zuena-luma-stage-oscuro.jpg"
       }
     },
     {

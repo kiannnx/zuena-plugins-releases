@@ -36,10 +36,27 @@ const store = {
 
 // ---------- Datos ----------
 function renderLauncher(m) {
-  const win = m?.downloads?.win32;
-  if (!win || !isHttps(win.url) || !/^[0-9a-f]{64}$/.test(win.sha256 ?? '')) throw new Error('launcher.json sin descarga válida para Windows');
+  const assetPath = (asset) => {
+    if (!isHttps(asset?.url) || !/^[0-9a-f]{64}$/.test(asset.sha256 ?? '')
+      || !Number.isSafeInteger(asset.size) || asset.size <= 0) return '';
+    try { return decodeURIComponent(new URL(asset.url).pathname); } catch { return ''; }
+  };
+  const zip = m?.downloads?.win32;
+  const portablePath = assetPath(zip);
+  if (!portablePath) throw new Error('launcher.json sin descarga válida para Windows');
+  const setup = m?.installers?.win32;
+  const setupPath = assetPath(setup);
+  const hasSetup = setupPath.toLowerCase().endsWith('.exe');
+  const win = hasSetup ? setup : zip;
+  const portable = $('#download-portable');
+  portable.href = zip.url;
+  portable.hidden = !hasSetup;
+  $('#steps-setup').hidden = !hasSetup;
+  $('#steps-portable').hidden = hasSetup;
   $$('[data-download]').forEach((a) => { if (a.getAttribute('href') !== '#descargar') a.href = win.url; });
-  $$('[data-download-label]').forEach((s) => { s.textContent = `Descargar ZUENA Plugins ${m.version}`; });
+  $$('[data-download-label]').forEach((s) => {
+    s.textContent = hasSetup ? 'Descargar instalador x64' : 'Descargar ZIP portátil x64';
+  });
   $$('[data-download-meta]').forEach((s) => { s.textContent = `Acceso anticipado · Windows 10 y 11 · 64 bits · ${fmtSize(win.size)}`; });
   $('#v-version').textContent = `${m.version} · acceso anticipado`;
   $('#v-date').textContent = fmtDate(m.published);
@@ -49,8 +66,8 @@ function renderLauncher(m) {
   const vt = `https://www.virustotal.com/gui/file/${win.sha256}`;
   $('#vt-link').href = vt;
   $('#vt-link-2').href = vt;
-  const zip = decodeURIComponent(win.url.split('/').pop() || '');
-  if (zip) $$('[data-zip-name]').forEach((s) => { s.textContent = zip; });
+  const file = (hasSetup ? setupPath : portablePath).split('/').pop();
+  if (file) $$('[data-download-name]').forEach((s) => { s.textContent = file; });
   const copy = $('#copy-sha');
   copy.hidden = !navigator.clipboard;
   copy.addEventListener('click', async () => {

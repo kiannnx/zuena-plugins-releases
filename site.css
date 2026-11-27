@@ -200,7 +200,9 @@ main { display: block; }
 .verify__hash dd { display: flex; align-items: center; gap: 12px; min-width: 0; }
 .verify__hash code { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--z-muted); }
 .copy { flex: none; min-height: 32px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--z-line); background: var(--z-raised); color: var(--z-ink); font: 600 13px var(--font); cursor: pointer; }
+.download__portable { margin-top: 14px; font-size: 14px; }
 .download__vt { margin: 20px 0 0; font-size: 14px; color: var(--z-muted); }
+.steps[hidden] { display: none; }
 
 /* 6 · Pasos */
 .block__head { max-width: 40em; margin-bottom: 40px; }
