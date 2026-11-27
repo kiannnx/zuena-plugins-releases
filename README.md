@@ -1,7 +1,8 @@
 # ZUENA Plugins · descargas
 
 Este repositorio publica **solo** los archivos que necesita el launcher de ZUENA Plugins: el catálogo,
-las descargas de los plugins y las versiones del propio launcher. El código fuente no está acá.
+las descargas de los plugins y las versiones del propio launcher. El código fuente es abierto (AGPLv3) y está en
+[kiannnx/zuena-plugins](https://github.com/kiannnx/zuena-plugins).
 
 ## Descargar el launcher (Windows 10/11, x64)
 
