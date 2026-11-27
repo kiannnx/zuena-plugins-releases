@@ -1,16 +1,26 @@
 {
   "schema": 1,
-  "version": "0.2.3",
-  "published": "2026-11-26",
+  "version": "0.2.4",
+  "published": "2026-11-27",
   "notes": [
-    "Estadísticas anónimas opcionales: apagadas por defecto, se activan en la guía de inicio o en Ajustes › Conexión. Al apagarlas se borra lo enviado.",
-    "Incluye todo lo de 0.2.2: actualización automática e instalación en el equipo desde el zip."
+    "Animación de apertura cada vez que abrís el launcher.",
+    "Actualizar todo: pone al día todos tus plugins de una vez, de a uno.",
+    "Novedades de cada actualización antes de instalarla.",
+    "Aparece en Aplicaciones instaladas de Windows y se puede desinstalar desde ahí. Los plugins no se borran.",
+    "Código abierto bajo AGPLv3."
   ],
   "downloads": {
     "win32": {
-      "url": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/launcher-v0.2.3/ZUENA-Plugins-0.2.3-win-x64.zip",
-      "sha256": "f872c384724a88b55317e4d9f854a55f3946eaf480aee456aad8461554eca506",
-      "size": 168071785
+      "url": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/launcher-v0.2.4/ZUENA-Plugins-0.2.4-win-x64.zip",
+      "sha256": "9fc6a5076a0592ed5f703f9344e89757fbb90f3c4b7cf8700dd7ca2af28c31c6",
+      "size": 168224662
+    }
+  },
+  "installers": {
+    "win32": {
+      "url": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/launcher-v0.2.4/ZUENA-Plugins-0.2.4-Setup-x64.exe",
+      "sha256": "255f6ea502e8a95f092a26d8b25e8314d8303a9c4a878a3c6b4bec9a9ab0e0a8",
+      "size": 168277960
     }
   }
 }
