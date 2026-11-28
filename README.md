@@ -16,5 +16,6 @@ las descargas de los plugins y las versiones del propio launcher. El código fue
 - **ZUENA EQ** v0.3.5 · disponible
 - **ZUENA Luma** v0.4.0 · disponible
 - **VoxTransit** v0.1.0 · próximamente
+- **ZUENA Link** v0.1.0 · disponible
 
-Actualizado: 2026-11-27
+Actualizado: 2026-11-28
