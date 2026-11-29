@@ -1,26 +1,38 @@
 {
   "schema": 1,
-  "version": "0.2.4",
-  "published": "2026-11-27",
+  "version": "0.2.5",
+  "published": "2026-11-29",
+  "changes": [
+    "Destacado muestra las novedades: plugins nuevos, actualizaciones y lo que viene, con qué cambia en cada versión.",
+    "«Reiniciar y actualizar» instala la versión nueva y, si algo falla, te dice por qué y te deja reintentar sin volver a descargar.",
+    "Panel de conexión: internet, catálogo y actualizaciones de un vistazo, desde el ícono de la barra.",
+    "Notificaciones con ícono por tipo: al tocarlas te llevan al plugin o a la sección. Se pueden quitar de a una.",
+    "Ajustes e Instalados ya no saltan ni pierden lo que estabas mirando mientras descargás.",
+    "El launcher funciona aunque Windows escriba su carpeta con nombres cortos.",
+    "El launcher se actualiza solo: descarga la versión nueva en segundo plano y la instala al cerrar. Se puede apagar en Ajustes."
+  ],
   "notes": [
-    "Animación de apertura cada vez que abrís el launcher.",
-    "Actualizar todo: pone al día todos tus plugins de una vez, de a uno.",
-    "Novedades de cada actualización antes de instalarla.",
-    "Aparece en Aplicaciones instaladas de Windows y se puede desinstalar desde ahí. Los plugins no se borran.",
-    "Código abierto bajo AGPLv3."
+    "Si tenés la 0.2.3 o la 0.2.4 y al reiniciar sigue la misma versión, instalá esta con el instalador de kiannnx.github.io/zuena-plugins-releases: va encima, sin desinstalar. Es una sola vez.",
+    "Destacado muestra las novedades: plugins nuevos, actualizaciones y lo que viene, con qué cambia en cada versión.",
+    "«Reiniciar y actualizar» instala la versión nueva y, si algo falla, te dice por qué y te deja reintentar sin volver a descargar.",
+    "Panel de conexión: internet, catálogo y actualizaciones de un vistazo, desde el ícono de la barra.",
+    "Notificaciones con ícono por tipo: al tocarlas te llevan al plugin o a la sección. Se pueden quitar de a una.",
+    "Ajustes e Instalados ya no saltan ni pierden lo que estabas mirando mientras descargás.",
+    "El launcher funciona aunque Windows escriba su carpeta con nombres cortos.",
+    "El launcher se actualiza solo: descarga la versión nueva en segundo plano y la instala al cerrar. Se puede apagar en Ajustes."
   ],
   "downloads": {
     "win32": {
-      "url": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/launcher-v0.2.4/ZUENA-Plugins-0.2.4-win-x64.zip",
-      "sha256": "9fc6a5076a0592ed5f703f9344e89757fbb90f3c4b7cf8700dd7ca2af28c31c6",
-      "size": 168224662
+      "url": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/launcher-v0.2.5/ZUENA-Plugins-0.2.5-win-x64.zip",
+      "sha256": "ad4965a0d63e79fd864de69b56829d323604b8a7b2908a4cd6008c24389c1f50",
+      "size": 170508579
     }
   },
   "installers": {
     "win32": {
-      "url": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/launcher-v0.2.4/ZUENA-Plugins-0.2.4-Setup-x64.exe",
-      "sha256": "255f6ea502e8a95f092a26d8b25e8314d8303a9c4a878a3c6b4bec9a9ab0e0a8",
-      "size": 168277960
+      "url": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/launcher-v0.2.5/ZUENA-Plugins-0.2.5-Setup-x64.exe",
+      "sha256": "44e425dc70899579e48a4095a4fcce519d1329a21e25fe01231555b03c15a099",
+      "size": 170561880
     }
   }
 }

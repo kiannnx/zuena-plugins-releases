@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://kiannnx.github.io/zuena-plugins-releases/"><img alt="Launcher" src="https://img.shields.io/badge/launcher-0.2.4-181a1c"></a>
+  <a href="https://kiannnx.github.io/zuena-plugins-releases/"><img alt="Launcher" src="https://img.shields.io/badge/launcher-0.2.5-181a1c"></a>
   <a href="https://github.com/kiannnx/zuena-plugins-releases/releases"><img alt="Descargas" src="https://img.shields.io/github/downloads/kiannnx/zuena-plugins-releases/total?label=descargas&color=181a1c"></a>
   <a href="https://github.com/kiannnx/zuena-plugins"><img alt="Código abierto, AGPL v3" src="https://img.shields.io/badge/c%C3%B3digo%20abierto-AGPL%20v3-181a1c"></a>
   <img alt="Windows 10 y 11, 64 bits" src="https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-181a1c">
@@ -21,11 +21,11 @@
 </p>
 
 <h3 align="center">
-  <a href="https://github.com/kiannnx/zuena-plugins-releases/releases/download/launcher-v0.2.4/ZUENA-Plugins-0.2.4-Setup-x64.exe">Descargar el instalador 0.2.4</a> · 160 MB
+  <a href="https://github.com/kiannnx/zuena-plugins-releases/releases/download/launcher-v0.2.5/ZUENA-Plugins-0.2.5-Setup-x64.exe">Descargar el instalador 0.2.5</a> · 163 MB
 </h3>
 
 <p align="center">
-  <a href="https://github.com/kiannnx/zuena-plugins-releases/releases/download/launcher-v0.2.4/ZUENA-Plugins-0.2.4-win-x64.zip">ZIP portátil</a> · <a href="https://kiannnx.github.io/zuena-plugins-releases/">Página de descarga</a> · <a href="#comprobar-cada-archivo">Comprobar cada archivo</a> · <a href="https://github.com/kiannnx/zuena-plugins-releases/releases">Todas las versiones</a>
+  <a href="https://github.com/kiannnx/zuena-plugins-releases/releases/download/launcher-v0.2.5/ZUENA-Plugins-0.2.5-win-x64.zip">ZIP portátil</a> · <a href="https://kiannnx.github.io/zuena-plugins-releases/">Página de descarga</a> · <a href="#comprobar-cada-archivo">Comprobar cada archivo</a> · <a href="https://github.com/kiannnx/zuena-plugins-releases/releases">Todas las versiones</a>
 </p>
 
 <p align="center">
@@ -64,13 +64,13 @@ Lo más cómodo es instalarlos desde el launcher: los descarga, comprueba su hue
 
 | Archivo | Qué es | Tamaño | SHA-256 | Análisis |
 |---|---|---|---|---|
-| [`ZUENA-Plugins-0.2.4-Setup-x64.exe`](https://github.com/kiannnx/zuena-plugins-releases/releases/download/launcher-v0.2.4/ZUENA-Plugins-0.2.4-Setup-x64.exe) | Instalador del launcher 0.2.4 | 160 MB | `255f6ea502e8a95f092a26d8b25e8314d8303a9c4a878a3c6b4bec9a9ab0e0a8` | [Ver en VirusTotal](https://www.virustotal.com/gui/file/255f6ea502e8a95f092a26d8b25e8314d8303a9c4a878a3c6b4bec9a9ab0e0a8) |
-| [`ZUENA-Plugins-0.2.4-win-x64.zip`](https://github.com/kiannnx/zuena-plugins-releases/releases/download/launcher-v0.2.4/ZUENA-Plugins-0.2.4-win-x64.zip) | Launcher 0.2.4, ZIP portátil | 160 MB | `9fc6a5076a0592ed5f703f9344e89757fbb90f3c4b7cf8700dd7ca2af28c31c6` | [Ver en VirusTotal](https://www.virustotal.com/gui/file/9fc6a5076a0592ed5f703f9344e89757fbb90f3c4b7cf8700dd7ca2af28c31c6) |
+| [`ZUENA-Plugins-0.2.5-Setup-x64.exe`](https://github.com/kiannnx/zuena-plugins-releases/releases/download/launcher-v0.2.5/ZUENA-Plugins-0.2.5-Setup-x64.exe) | Instalador del launcher 0.2.5 | 163 MB | `44e425dc70899579e48a4095a4fcce519d1329a21e25fe01231555b03c15a099` | [Ver en VirusTotal](https://www.virustotal.com/gui/file/44e425dc70899579e48a4095a4fcce519d1329a21e25fe01231555b03c15a099) |
+| [`ZUENA-Plugins-0.2.5-win-x64.zip`](https://github.com/kiannnx/zuena-plugins-releases/releases/download/launcher-v0.2.5/ZUENA-Plugins-0.2.5-win-x64.zip) | Launcher 0.2.5, ZIP portátil | 163 MB | `ad4965a0d63e79fd864de69b56829d323604b8a7b2908a4cd6008c24389c1f50` | [Ver en VirusTotal](https://www.virustotal.com/gui/file/ad4965a0d63e79fd864de69b56829d323604b8a7b2908a4cd6008c24389c1f50) |
 | [`zuena-eq-0.3.5-win32.zip`](https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.5/zuena-eq-0.3.5-win32.zip) | ZUENA EQ 0.3.5 | 4.0 MB | `70805a94f1b4a85fed97b6deb05d3d8f0fc80e76c1ca01f01a7a1cbcb5985554` | [Ver en VirusTotal](https://www.virustotal.com/gui/file/70805a94f1b4a85fed97b6deb05d3d8f0fc80e76c1ca01f01a7a1cbcb5985554) |
 | [`zuena-luma-0.4.0-win32.zip`](https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-luma-v0.4.0/zuena-luma-0.4.0-win32.zip) | ZUENA Luma 0.4.0 | 3.7 MB | `226eee22e79df614d1ab504c2752efb81e96198984cccdc48bad6bfc1cbb700e` | [Ver en VirusTotal](https://www.virustotal.com/gui/file/226eee22e79df614d1ab504c2752efb81e96198984cccdc48bad6bfc1cbb700e) |
 | [`zuena-link-0.1.0-win32.zip`](https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-link-v0.1.0/zuena-link-0.1.0-win32.zip) | ZUENA Link 0.1.0 | 4.3 MB | `450764a7cf844b2bbfe2991326556bef923be8f60f1548db69f7efbad70291d9` | [Ver en VirusTotal](https://www.virustotal.com/gui/file/450764a7cf844b2bbfe2991326556bef923be8f60f1548db69f7efbad70291d9) |
 
-1. **Huella.** En PowerShell, en la carpeta de la descarga: `Get-FileHash .\ZUENA-Plugins-0.2.4-Setup-x64.exe -Algorithm SHA256`. Tiene que dar exactamente la huella de la tabla. Si cambia un solo byte, no coincide.
+1. **Huella.** En PowerShell, en la carpeta de la descarga: `Get-FileHash .\ZUENA-Plugins-0.2.5-Setup-x64.exe -Algorithm SHA256`. Tiene que dar exactamente la huella de la tabla. Si cambia un solo byte, no coincide.
 2. **VirusTotal.** El enlace de cada fila muestra el análisis de más de 70 antivirus. Si dice que no encontró el archivo, todavía nadie lo subió: [subilo vos](https://www.virustotal.com/gui/home/upload).
 3. **Microsoft Defender.** Clic derecho sobre el archivo › **Analizar con Microsoft Defender**.
 4. **El código.** Todo sale de [kiannnx/zuena-plugins](https://github.com/kiannnx/zuena-plugins): plugins en C++, launcher en JavaScript e instalador en C#. Podés leerlo y compilarlo vos.
@@ -103,4 +103,4 @@ Hecho por **Luciano Bengolea · k1anN** ([@kiannnx](https://github.com/kiannnx))
 
 **English.** Official downloads of ZUENA Plugins: a free Windows launcher and VST3 audio plugins, open source under the GNU AGPL v3 at [kiannnx/zuena-plugins](https://github.com/kiannnx/zuena-plugins). Early access: usable today, under active development, and it may have bugs. Every file above lists its SHA-256 and a VirusTotal link so you can verify it yourself.
 
-Actualizado: 2026-11-28
+Actualizado: 2026-11-29
