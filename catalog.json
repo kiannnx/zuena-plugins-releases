@@ -348,7 +348,7 @@
     {
       "id": "zuena-link",
       "name": "ZUENA Link",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "available",
       "category": "Transmisión",
       "icon": "wave",
@@ -401,12 +401,12 @@
       ],
       "gallery": [
         {
-          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-link-v0.1.0/zuena-link-shot-claro.png",
-          "caption": "Panel claro de la versión 0.1.0"
+          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-link-v0.1.1/zuena-link-shot-claro.png",
+          "caption": "Panel claro de la versión 0.1.1"
         },
         {
-          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-link-v0.1.0/zuena-link-shot-oscuro.png",
-          "caption": "Panel oscuro de la versión 0.1.0"
+          "src": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-link-v0.1.1/zuena-link-shot-oscuro.png",
+          "caption": "Panel oscuro de la versión 0.1.1"
         }
       ],
       "specs": [
@@ -424,7 +424,7 @@
         ],
         [
           "Hacia OBS",
-          "Bloque del DAW + colchón de 5, 10 o 25 ms"
+          "Bloque del DAW + colchón de 5, 10 o 25 ms, que crece solo si el DAW se traba"
         ],
         [
           "Salida",
@@ -445,6 +445,15 @@
       ],
       "changelog": [
         {
+          "version": "0.1.1",
+          "date": "2026-11-29",
+          "items": [
+            "OBS sin cortes aunque el DAW entregue el audio a ráfagas (procesamiento anticipado) o se trabe: el colchón crece lo justo y después vuelve a bajar.",
+            "Con un DAW regular la latencia sigue siendo exactamente la elegida.",
+            "Lo mismo para la salida a un dispositivo de Windows."
+          ]
+        },
+        {
           "version": "0.1.0",
           "date": "2026-11-28",
           "items": [
@@ -456,9 +465,9 @@
       ],
       "downloads": {
         "win32": {
-          "url": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-link-v0.1.0/zuena-link-0.1.0-win32.zip",
-          "sha256": "450764a7cf844b2bbfe2991326556bef923be8f60f1548db69f7efbad70291d9",
-          "size": 4549850
+          "url": "https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-link-v0.1.1/zuena-link-0.1.1-win32.zip",
+          "sha256": "aa76bad2ef5db95df3a643aa7b4bb6bd1be2a81d00ce9765e550b75492682ea7",
+          "size": 4554458
         }
       }
     }

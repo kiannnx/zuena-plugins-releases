@@ -53,7 +53,7 @@ Requisitos: Windows 10 u 11 de 64 bits y un DAW que cargue VST3.
 | **ZUENA EQ** | 0.3.5 | Ecualizador dinámico de 24 bandas con Fase Natural 2x | [ZIP](https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.5/zuena-eq-0.3.5-win32.zip) · 4.0 MB |
 | **ZUENA Luma** | 0.4.0 | Compresión óptica con memoria y vúmetro calibrado | [ZIP](https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-luma-v0.4.0/zuena-luma-0.4.0-win32.zip) · 3.7 MB |
 | **VoxTransit** | Próximamente | Transiciones vocales sincronizadas al BPM | — |
-| **ZUENA Link** | 0.1.0 | Tu pista en OBS, sin cable virtual | [ZIP](https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-link-v0.1.0/zuena-link-0.1.0-win32.zip) · 4.3 MB |
+| **ZUENA Link** | 0.1.1 | Tu pista en OBS, sin cable virtual | [ZIP](https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-link-v0.1.1/zuena-link-0.1.1-win32.zip) · 4.3 MB |
 
 Lo más cómodo es instalarlos desde el launcher: los descarga, comprueba su huella y los deja en `C:\Program Files\Common Files\VST3`.
 
@@ -68,7 +68,7 @@ Lo más cómodo es instalarlos desde el launcher: los descarga, comprueba su hue
 | [`ZUENA-Plugins-0.2.5-win-x64.zip`](https://github.com/kiannnx/zuena-plugins-releases/releases/download/launcher-v0.2.5/ZUENA-Plugins-0.2.5-win-x64.zip) | Launcher 0.2.5, ZIP portátil | 163 MB | `ad4965a0d63e79fd864de69b56829d323604b8a7b2908a4cd6008c24389c1f50` | [Ver en VirusTotal](https://www.virustotal.com/gui/file/ad4965a0d63e79fd864de69b56829d323604b8a7b2908a4cd6008c24389c1f50) |
 | [`zuena-eq-0.3.5-win32.zip`](https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-eq-v0.3.5/zuena-eq-0.3.5-win32.zip) | ZUENA EQ 0.3.5 | 4.0 MB | `70805a94f1b4a85fed97b6deb05d3d8f0fc80e76c1ca01f01a7a1cbcb5985554` | [Ver en VirusTotal](https://www.virustotal.com/gui/file/70805a94f1b4a85fed97b6deb05d3d8f0fc80e76c1ca01f01a7a1cbcb5985554) |
 | [`zuena-luma-0.4.0-win32.zip`](https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-luma-v0.4.0/zuena-luma-0.4.0-win32.zip) | ZUENA Luma 0.4.0 | 3.7 MB | `226eee22e79df614d1ab504c2752efb81e96198984cccdc48bad6bfc1cbb700e` | [Ver en VirusTotal](https://www.virustotal.com/gui/file/226eee22e79df614d1ab504c2752efb81e96198984cccdc48bad6bfc1cbb700e) |
-| [`zuena-link-0.1.0-win32.zip`](https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-link-v0.1.0/zuena-link-0.1.0-win32.zip) | ZUENA Link 0.1.0 | 4.3 MB | `450764a7cf844b2bbfe2991326556bef923be8f60f1548db69f7efbad70291d9` | [Ver en VirusTotal](https://www.virustotal.com/gui/file/450764a7cf844b2bbfe2991326556bef923be8f60f1548db69f7efbad70291d9) |
+| [`zuena-link-0.1.1-win32.zip`](https://github.com/kiannnx/zuena-plugins-releases/releases/download/zuena-link-v0.1.1/zuena-link-0.1.1-win32.zip) | ZUENA Link 0.1.1 | 4.3 MB | `aa76bad2ef5db95df3a643aa7b4bb6bd1be2a81d00ce9765e550b75492682ea7` | [Ver en VirusTotal](https://www.virustotal.com/gui/file/aa76bad2ef5db95df3a643aa7b4bb6bd1be2a81d00ce9765e550b75492682ea7) |
 
 1. **Huella.** En PowerShell, en la carpeta de la descarga: `Get-FileHash .\ZUENA-Plugins-0.2.5-Setup-x64.exe -Algorithm SHA256`. Tiene que dar exactamente la huella de la tabla. Si cambia un solo byte, no coincide.
 2. **VirusTotal.** El enlace de cada fila muestra el análisis de más de 70 antivirus. Si dice que no encontró el archivo, todavía nadie lo subió: [subilo vos](https://www.virustotal.com/gui/home/upload).
